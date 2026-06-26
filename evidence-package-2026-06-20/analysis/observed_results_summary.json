@@ -1,0 +1,11 @@
+{
+  "scope": "sanitized public release summary; controlled source exports, implementation repository, source videos, and validation-build provenance are excluded",
+  "row_count": 30,
+  "qc_ok": 30,
+  "target_condition_rows": 25,
+  "no_target_control_rows": 5,
+  "target_state_true_in_target_rows": 25,
+  "target_state_false_in_no_target_controls": 5,
+  "no_target_zero_glottic_frames": 5,
+  "positive_esophageal_related_checklist_fields": 0
+}

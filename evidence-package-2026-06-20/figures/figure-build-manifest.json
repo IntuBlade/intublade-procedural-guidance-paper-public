@@ -1,0 +1,69 @@
+{
+  "builder": "scripts/build_observed_results_figures_2026_06_20.py",
+  "source_data": "evidence-package-2026-06-20/s1_run_level_supplement_observed.csv",
+  "font_family": "Arial",
+  "font_sans_serif": [
+    "Arial",
+    "Helvetica",
+    "Liberation Sans",
+    "DejaVu Sans"
+  ],
+  "palette": {
+    "C1": "#0072B2",
+    "C2": "#56B4E9",
+    "C3": "#CC79A7",
+    "C4": "#D55E00",
+    "C5": "#009E73",
+    "C6": "#999999"
+  },
+  "width_limit_in": 7.086614173228347,
+  "figures": [
+    {
+      "artifact_id": "Figure 1",
+      "stem": "figure-1-evidence-chain",
+      "width_in": 7.0,
+      "height_in": 2.85,
+      "within_180mm_limit": true,
+      "source": "Rebuilt as a flat matplotlib vector schematic from the observed package source boundary and run-package fields.",
+      "outputs": {
+        "pdf": "evidence-package-2026-06-20/figures/figure-1-evidence-chain.pdf",
+        "png": "evidence-package-2026-06-20/figures/figure-1-evidence-chain.png"
+      },
+      "caption": "Figure 1. Computer-vision telemetry evidence chain. The schematic shows how a simulator airway video is represented as machine-exported observations, event telemetry, human-entered fields, derived summaries, and an auditable run package. This audit checks traceable telemetry, not detection accuracy, tube-placement confirmation, training effect, clinical performance, or patient outcomes."
+    },
+    {
+      "artifact_id": "Figure 2",
+      "stem": "figure-2-stress-signatures",
+      "width_in": 7.0,
+      "height_in": 4.55,
+      "within_180mm_limit": true,
+      "source": "Generated from evidence-package-2026-06-20/s1_run_level_supplement_observed.csv run-level values.",
+      "outputs": {
+        "pdf": "evidence-package-2026-06-20/figures/figure-2-stress-signatures.pdf",
+        "png": "evidence-package-2026-06-20/figures/figure-2-stress-signatures.png"
+      },
+      "caption": "Figure 2. Run-level stress signatures by predefined condition. Dots show individual observed manikin runs and black ticks show condition medians, with five runs per condition. C4 degraded-view runs carried the highest median lost-view burden, while C6 no-target controls had no first model-detected glottic target, no acceptable-view duration, and low exploratory debrief scores."
+    },
+    {
+      "artifact_id": "Figure 3",
+      "stem": "figure-3-target-no-target-separation",
+      "width_in": 7.0,
+      "height_in": 2.7,
+      "within_180mm_limit": true,
+      "source": "Generated from evidence-package-2026-06-20/s1_run_level_supplement_observed.csv run-level values.",
+      "outputs": {
+        "pdf": "evidence-package-2026-06-20/figures/figure-3-target-no-target-separation.pdf",
+        "png": "evidence-package-2026-06-20/figures/figure-3-target-no-target-separation.png"
+      },
+      "caption": "Figure 3. Target/no-target JSON behavior and interpretation limits. The JSON target-state flag was internally consistent with predefined target-condition rows and C6 no-target controls in this 30-run package. The flag was true in 25 of 25 target-condition runs and false in 5 of 5 C6 controls. The figure supports corrected-package traceability and assigned-condition consistency only; it does not establish blinded timing agreement, report quality, training effect, tube placement, autonomous guidance, esophageal-intubation detection, clinical efficacy, sensitivity, specificity, frame-level false-positive or false-negative rates, or patient outcomes."
+    }
+  ],
+  "removed": {
+    "artifact_id": "Original Figure 2",
+    "reason": "Removed because the run-package integrity dashboard duplicated the tabled completeness checks.",
+    "former_files": [
+      "evidence-package-2026-06-20/figures/figure-2-observed-package-completeness.png",
+      "publication-figures/fusion-2026-06-20/figures/figure-2-fusion-package-integrity.png"
+    ]
+  }
+}

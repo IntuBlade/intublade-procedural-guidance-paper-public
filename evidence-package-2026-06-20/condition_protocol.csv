@@ -1,0 +1,7 @@
+condition_code,condition_name,protocol_description
+C1,Clean view,clean lens and normal approach
+C2,Off-center correction,glottis held off-center for 2 to 3 seconds before correction
+C3,Lost view and reacquisition,"glottis acquired, deliberately lost for 1 to 2 seconds, then reacquired"
+C4,Degraded view,rapid motion to simulate chest compressions
+C5,Tube passage,tube passage kept visible through the cords
+C6,No-target control,non-target airway or dark-field views without tube passage

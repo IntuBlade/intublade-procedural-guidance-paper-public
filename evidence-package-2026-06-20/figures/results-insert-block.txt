@@ -1,0 +1,11 @@
+[FIG1]
+Figure 1. Computer-vision telemetry evidence chain. The schematic shows how a simulator airway video is represented as machine-exported observations, event telemetry, human-entered fields, derived summaries, and an auditable run package. This audit checks traceable telemetry, not detection accuracy, tube-placement confirmation, training effect, clinical performance, or patient outcomes.
+
+[FIG2]
+Figure 2. Run-level stress signatures by predefined condition. Dots show individual observed manikin runs and black ticks show condition medians, with five runs per condition. C4 degraded-view runs carried the highest median lost-view burden, while C6 no-target controls had no first model-detected glottic target, no acceptable-view duration, and low exploratory debrief scores.
+
+Supplemental table. Condition-level JSON-derived results from the observed 30-run package.
+[TABLE7]
+
+[FIG3]
+Figure 3. Target/no-target JSON behavior and interpretation limits. The JSON target-state flag was internally consistent with predefined target-condition rows and C6 no-target controls in this 30-run package. The flag was true in 25 of 25 target-condition runs and false in 5 of 5 C6 controls. The figure supports corrected-package traceability and assigned-condition consistency only; it does not establish blinded timing agreement, report quality, training effect, tube placement, autonomous guidance, esophageal-intubation detection, clinical efficacy, sensitivity, specificity, frame-level false-positive or false-negative rates, or patient outcomes.
