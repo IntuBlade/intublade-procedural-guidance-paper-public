@@ -2,7 +2,7 @@
 
 Andrew Napier, MD (1,2,*); Serge Klement (1); Ben Fedeles, MD (1)
 
-1. IntuBlade Co., Tampa, FL, USA.
+1. IntuBlade Co., San Francisco, CA, USA.
 
 2. Stanford School of Medicine, Stanford University, Stanford, CA, USA.
 
